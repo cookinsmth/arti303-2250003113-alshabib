@@ -30,3 +30,12 @@ AI assistant used: **Claude (Anthropic)**. It was used to help complete the labs
 - **What it produced:** `clean_student_records()`: tidies column names, strips text, drops duplicates, fills numeric gaps with the median and text gaps with "Unknown", writes `data/students_clean_ai.csv`.
 - **What I checked / found:** It ran without errors, but `gpa` stayed text, `ce`/`cs` and six spellings of gender were not standardised, and a missing credit value was invented (83.0). It still had 12 rows. Running is not the same as clean.
 - **Where:** `notebooks/lab05.ipynb`, AI checkpoint section
+
+## Lab 06 – Data Visualization & EDA
+
+- **Date:** 2026-12-09
+- **Pattern:** Check what the chart claims
+- **Prompt (exact):** "Using pandas and matplotlib, make a chart showing which department is best at GPA. The data is in data/students_eda.csv with columns student_id, dept, study_hours, attendance, phone_hours, gpa."
+- **What it produced:** A bar chart of mean GPA per department, sorted, with CE in green and the title "Best department by average GPA: CE".
+- **What I checked / found:** The y axis starts at 0 and the axes are labelled, but the chart hides spread and group sizes. CE 3.15 vs BME 3.11 vs CS 2.96 with overlapping 95% intervals (about ±0.15), so calling CE "best" is not supported.
+- **Where:** `notebooks/lab06.ipynb`, AI checkpoint section
