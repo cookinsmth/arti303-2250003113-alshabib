@@ -21,3 +21,12 @@ AI assistant used: **Claude (Anthropic)**. It was used to help complete the labs
 - **What it produced:** `list(dict.fromkeys(items))`, which gave `[3, 1, 2]` for `[3, 1, 2, 3, 1]`. The common alternative `list(set(items))` gave `[1, 2, 3]`.
 - **What I checked / found:** Both remove duplicates, but `set` loses the original order. I used the order-preserving version because the prompt never said whether order mattered.
 - **Where:** `notebooks/lab02.ipynb`, AI checkpoint section
+
+## Lab 05 – Pandas: Making Broken Data Trustworthy
+
+- **Date:** 2026-12-09
+- **Pattern:** Check what it assumed
+- **Prompt (exact):** "Write Python code using pandas to clean a CSV file of student records and handle missing values."
+- **What it produced:** `clean_student_records()`: tidies column names, strips text, drops duplicates, fills numeric gaps with the median and text gaps with "Unknown", writes `data/students_clean_ai.csv`.
+- **What I checked / found:** It ran without errors, but `gpa` stayed text, `ce`/`cs` and six spellings of gender were not standardised, and a missing credit value was invented (83.0). It still had 12 rows. Running is not the same as clean.
+- **Where:** `notebooks/lab05.ipynb`, AI checkpoint section
