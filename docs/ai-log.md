@@ -48,3 +48,12 @@ AI assistant used: **Claude (Anthropic)**. It was used to help complete the labs
 - **What it produced:** A `ColumnTransformer` with a median-impute + scale pipeline and a one-hot pipeline, fitted after a stratified 80/20 split.
 - **What I checked / found:** No preprocessing leak: the scaler saw 160 rows, the training set only. But it kept `gpa` as a feature, and `at_risk` is defined from GPA, so that is a column leak.
 - **Where:** `notebooks/lab07.ipynb`, AI checkpoint section
+
+## Lab 08 – PyTorch Tensors and Data Loading
+
+- **Date:** 2026-12-09
+- **Pattern:** Read the docs, then validate the code
+- **Prompt (exact):** "Write a PyTorch Dataset class that reads data/students_ready.csv (feature columns study_hours, attendance, phone_hours, credit_load and a label column at_risk), and a DataLoader with batch size 32."
+- **What it produced:** `StudentRiskDataset` with `__len__`/`__getitem__`, converting to tensors once in `__init__`, and a shuffled `DataLoader`.
+- **What I checked / found:** dtypes were correct (float32 features, int64 labels) because it set them explicitly. It shuffles, and `drop_last=False` leaves a last batch of 8 (200 = 6 x 32 + 8).
+- **Where:** `notebooks/lab08.ipynb`, AI checkpoint section
