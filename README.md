@@ -24,6 +24,7 @@ Each lab is a notebook in `notebooks/`, developed on its own branch (`lab01`, `l
 | 08 | [`notebooks/lab08.ipynb`](notebooks/lab08.ipynb) | PyTorch Tensors and Data Loading |
 | 09 | [`notebooks/lab09.ipynb`](notebooks/lab09.ipynb) | Computing, Serialization, Autograd & Memory |
 | 10 | [`notebooks/lab10.ipynb`](notebooks/lab10.ipynb) | Natural Language Processing |
+| 11 | [`notebooks/lab11.ipynb`](notebooks/lab11.ipynb) | Image and Video Processing |
 
 ## Repository layout
 

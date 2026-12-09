@@ -66,3 +66,12 @@ AI assistant used: **Claude (Anthropic)**. It was used to help complete the labs
 - **What it produced:** A `benchmark_matmul` function with a warm-up run, `perf_counter`, 10 repeats, and `torch.cuda.synchronize()` for CUDA.
 - **What I checked / found:** This computer has no GPU, so only the CPU ran (about 56 ms per 2048 x 2048 product). It only synchronises for CUDA (not MPS), times one size only, and leaves out the copy to the device.
 - **Where:** `notebooks/lab09.ipynb`, AI checkpoint section
+
+## Lab 11 – Image and Video Processing
+
+- **Date:** 2026-12-09
+- **Pattern:** The validator says yes. Now look.
+- **Prompt (exact):** "Write a Python function `load_folder(folder)` using OpenCV and PyTorch that loads every image in a folder and returns one batch tensor for a neural network that expects 224x224 RGB images with values between 0 and 1."
+- **What it produced:** `load_folder`: reads each image, converts BGR to RGB, resizes to 224 x 224, scales to 0-1, and stacks them into a (6, 3, 224, 224) float32 tensor.
+- **What I checked / found:** My validator found no problems, but the pictures show squashed and stretched images (no centre crop), a dark image still dark, a noisy one still noisy, and a blurry upscaled thumbnail.
+- **Where:** `notebooks/lab11.ipynb`, AI checkpoint section
