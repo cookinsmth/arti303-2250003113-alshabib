@@ -16,6 +16,7 @@ Each lab is a notebook in `notebooks/`, developed on its own branch (`lab01`, `l
 |---|---|---|
 | 01 | [`notebooks/lab01.ipynb`](notebooks/lab01.ipynb) | Environment & Python Basics |
 | 02 | [`notebooks/lab02.ipynb`](notebooks/lab02.ipynb) | Lists, Tuples, Sets & Dictionaries |
+| 03 | [`notebooks/lab03.ipynb`](notebooks/lab03.ipynb) | Environments, Project Structure & Reliable Code |
 
 ## Repository layout
 
@@ -40,6 +41,7 @@ python -m venv .venv
 source .venv/Scripts/activate      # Git Bash on Windows; macOS/Linux: source .venv/bin/activate
                                    # PowerShell: .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
+python -m pytest tests/ -v
 ```
 
 ## Run the notebooks

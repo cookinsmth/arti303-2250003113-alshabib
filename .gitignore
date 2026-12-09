@@ -1,4 +1,4 @@
-# Virtual environment
+# Virtual environment: rebuild it from requirements.txt instead
 .venv/
 **/.venv/
 
@@ -7,12 +7,19 @@ __pycache__/
 **/__pycache__/
 *.pyc
 
-# Jupyter autosave files
-.ipynb_checkpoints/
+# Program output, not source
+logs/
 
 # Credentials: never commit these
 kaggle.json
 .env
 
-# OS files
+# Jupyter autosave files
+.ipynb_checkpoints/
+
+# Test cache and OS files
+.pytest_cache/
 .DS_Store
+
+# Large file that lab09 regenerates on every run
+data/big_tensor.pt
