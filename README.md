@@ -15,6 +15,7 @@ Each lab is a notebook in `notebooks/`, developed on its own branch (`lab01`, `l
 | Lab | Notebook | Topic |
 |---|---|---|
 | 01 | [`notebooks/lab01.ipynb`](notebooks/lab01.ipynb) | Environment & Python Basics |
+| 02 | [`notebooks/lab02.ipynb`](notebooks/lab02.ipynb) | Lists, Tuples, Sets & Dictionaries |
 
 ## Repository layout
 
