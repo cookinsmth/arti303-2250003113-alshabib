@@ -17,6 +17,7 @@ Each lab is a notebook in `notebooks/`, developed on its own branch (`lab01`, `l
 | 01 | [`notebooks/lab01.ipynb`](notebooks/lab01.ipynb) | Environment & Python Basics |
 | 02 | [`notebooks/lab02.ipynb`](notebooks/lab02.ipynb) | Lists, Tuples, Sets & Dictionaries |
 | 03 | [`notebooks/lab03.ipynb`](notebooks/lab03.ipynb) | Environments, Project Structure & Reliable Code |
+| 04 | [`notebooks/lab04.ipynb`](notebooks/lab04.ipynb) | NumPy: Arrays and Vectors |
 
 ## Repository layout
 
