@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+**/.venv/
+
+# Compiled Python files
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Jupyter autosave files
+.ipynb_checkpoints/
+
+# Credentials: never commit these
+kaggle.json
+.env
+
+# OS files
+.DS_Store

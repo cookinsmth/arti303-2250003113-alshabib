@@ -1,0 +1,50 @@
+# ARTI 303 – Programming for AI
+
+| | |
+|---|---|
+| **Name** | Fatim Mohammed Alshabib |
+| **Student ID** | 2250003113 |
+| **Section** | AI01 |
+
+My semester repository for the ARTI 303 labs (IAU, College of Computer Science and Information Technology).
+Each lab is a notebook in `notebooks/`, developed on its own branch (`lab01`, `lab02`, …) and merged into
+`main` with a pull request.
+
+## Labs
+
+| Lab | Notebook | Topic |
+|---|---|---|
+| – | – | (labs are added here week by week) |
+
+## Repository layout
+
+| Folder / file | Holds |
+|---|---|
+| `notebooks/` | one notebook per lab |
+| `src/` | reusable `.py` modules |
+| `tests/` | automated tests (pytest) |
+| `data/` | data files the notebooks create and read |
+| `figures/` | saved charts |
+| `docs/ai-log.md` | my AI usage log |
+| `requirements.txt` | pinned packages for the whole repository |
+
+`logs/` and `.venv/` are created when the notebooks run and are never committed (see `.gitignore`).
+
+## Set up
+
+Python 3.12 (see Lab 1). From the repository folder, in a terminal (Git Bash or PowerShell):
+
+```bash
+python -m venv .venv
+source .venv/Scripts/activate      # Git Bash on Windows; macOS/Linux: source .venv/bin/activate
+                                   # PowerShell: .venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
+## Run the notebooks
+
+Open the repository folder in VS Code, open a notebook in `notebooks/`, select the `.venv` interpreter,
+then **Restart** and **Run All**. The included `.vscode/settings.json` runs notebooks from the repository
+folder, so they read and write `data/`, `src/`, `tests/` and `figures/` at the top level.
+
+Lab 10 downloads NLTK data and a Hugging Face tokenizer the first time it runs, so it needs internet once.
