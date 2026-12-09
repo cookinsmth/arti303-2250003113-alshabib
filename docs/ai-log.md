@@ -57,3 +57,12 @@ AI assistant used: **Claude (Anthropic)**. It was used to help complete the labs
 - **What it produced:** `StudentRiskDataset` with `__len__`/`__getitem__`, converting to tensors once in `__init__`, and a shuffled `DataLoader`.
 - **What I checked / found:** dtypes were correct (float32 features, int64 labels) because it set them explicitly. It shuffles, and `drop_last=False` leaves a last batch of 8 (200 = 6 x 32 + 8).
 - **Where:** `notebooks/lab08.ipynb`, AI checkpoint section
+
+## Lab 09 – Computing, Serialization, Autograd & Memory
+
+- **Date:** 2026-12-09
+- **Pattern:** Validate a benchmark
+- **Prompt (exact):** "Write PyTorch code that compares how long a matrix multiplication takes on the CPU and on the GPU."
+- **What it produced:** A `benchmark_matmul` function with a warm-up run, `perf_counter`, 10 repeats, and `torch.cuda.synchronize()` for CUDA.
+- **What I checked / found:** This computer has no GPU, so only the CPU ran (about 56 ms per 2048 x 2048 product). It only synchronises for CUDA (not MPS), times one size only, and leaves out the copy to the device.
+- **Where:** `notebooks/lab09.ipynb`, AI checkpoint section
