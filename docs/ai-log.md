@@ -75,3 +75,12 @@ AI assistant used: **Claude (Anthropic)**. It was used to help complete the labs
 - **What it produced:** `load_folder`: reads each image, converts BGR to RGB, resizes to 224 x 224, scales to 0-1, and stacks them into a (6, 3, 224, 224) float32 tensor.
 - **What I checked / found:** My validator found no problems, but the pictures show squashed and stretched images (no centre crop), a dark image still dark, a noisy one still noisy, and a blurry upscaled thumbnail.
 - **Where:** `notebooks/lab11.ipynb`, AI checkpoint section
+
+## Lab 12 – Sequential Data: From a Messy Recording to Model-Ready Windows
+
+- **Date:** 2026-12-09
+- **Pattern:** The shape looks right. Is the data?
+- **Prompt (exact):** "Write a Python function `prepare_signal(csv_path, window_seconds)` that loads a sensor recording CSV with a `timestamp` column and an `ecg_mv` column, cuts it into fixed-length windows for a machine learning model, and splits them into train and test sets. Return `train, test`."
+- **What it produced:** Sorts and de-duplicates the timestamps, interpolates missing values, estimates the rate, cuts non-overlapping 5 s windows and splits them at random: train (9, 1280), test (2, 1280).
+- **What I checked / found:** The shapes are right, but the 0.5 s gap is silently interpolated, 0.30 mV of 60 Hz hum remains (no filter), and the random split puts neighbouring windows in train and test, so a test score would be too optimistic.
+- **Where:** `notebooks/lab12.ipynb`, AI checkpoint section

@@ -13,3 +13,4 @@ nltk==3.10.4
 transformers==5.27.0
 opencv-python==5.1.0.95
 pillow==13.0.0
+scipy==1.17.1

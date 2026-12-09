@@ -25,6 +25,7 @@ Each lab is a notebook in `notebooks/`, developed on its own branch (`lab01`, `l
 | 09 | [`notebooks/lab09.ipynb`](notebooks/lab09.ipynb) | Computing, Serialization, Autograd & Memory |
 | 10 | [`notebooks/lab10.ipynb`](notebooks/lab10.ipynb) | Natural Language Processing |
 | 11 | [`notebooks/lab11.ipynb`](notebooks/lab11.ipynb) | Image and Video Processing |
+| 12 | [`notebooks/lab12.ipynb`](notebooks/lab12.ipynb) | Sequential Data: From a Messy Recording to Model-Ready Windows |
 
 ## Repository layout
 
