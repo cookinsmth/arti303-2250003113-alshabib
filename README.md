@@ -20,6 +20,7 @@ Each lab is a notebook in `notebooks/`, developed on its own branch (`lab01`, `l
 | 04 | [`notebooks/lab04.ipynb`](notebooks/lab04.ipynb) | NumPy: Arrays and Vectors |
 | 05 | [`notebooks/lab05.ipynb`](notebooks/lab05.ipynb) | Pandas: Making Broken Data Trustworthy |
 | 06 | [`notebooks/lab06.ipynb`](notebooks/lab06.ipynb) | Data Visualization & EDA |
+| 07 | [`notebooks/lab07.ipynb`](notebooks/lab07.ipynb) | Data Preprocessing for AI |
 
 ## Repository layout
 

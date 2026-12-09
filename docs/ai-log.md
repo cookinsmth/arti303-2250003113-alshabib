@@ -39,3 +39,12 @@ AI assistant used: **Claude (Anthropic)**. It was used to help complete the labs
 - **What it produced:** A bar chart of mean GPA per department, sorted, with CE in green and the title "Best department by average GPA: CE".
 - **What I checked / found:** The y axis starts at 0 and the axes are labelled, but the chart hides spread and group sizes. CE 3.15 vs BME 3.11 vs CS 2.96 with overlapping 95% intervals (about ±0.15), so calling CE "best" is not supported.
 - **Where:** `notebooks/lab06.ipynb`, AI checkpoint section
+
+## Lab 07 – Data Preprocessing for AI
+
+- **Date:** 2026-12-09
+- **Pattern:** Check where it split
+- **Prompt (exact):** "Write Python code using scikit-learn to preprocess a dataset for machine learning: scale the numeric columns, one-hot encode the categorical columns, fill missing values, and split into train and test. The data is in data/students_prep.csv with columns student_id, dept, study_mode, study_hours, attendance, phone_hours, credit_load, gpa, at_risk (the target)."
+- **What it produced:** A `ColumnTransformer` with a median-impute + scale pipeline and a one-hot pipeline, fitted after a stratified 80/20 split.
+- **What I checked / found:** No preprocessing leak: the scaler saw 160 rows, the training set only. But it kept `gpa` as a feature, and `at_risk` is defined from GPA, so that is a column leak.
+- **Where:** `notebooks/lab07.ipynb`, AI checkpoint section
